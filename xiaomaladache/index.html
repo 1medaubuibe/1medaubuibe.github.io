@@ -1,0 +1,791 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小马拉大车影院_私人影院包房推荐_小型观影空间</title>
+<meta name="description" content="小马拉大车影院专注精致小型观影空间，提供私人影院包房、情侣影音包房与聚会观影服务，预约看片、设备升级与场地实景介绍一应俱全。">
+<meta name="keywords" content="小马拉大车影院,私人影院,小型影院包房,观影空间">
+<meta property="og:title" content="小马拉大车影院_私人影院包房推荐_小型观影空间">
+<meta property="og:description" content="小马拉大车影院专注精致小型观影空间，提供私人影院包房、情侣影音包房与聚会观影服务。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a2a4a'/%3E%3Cpath d='M16 20h32v24H16z' fill='%23e9a23b'/%3E%3Cpath d='M27 26l14 8-14 8z' fill='%231a2a4a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16213a;
+  --ink-soft:#3c4761;
+  --brand:#1f3a6b;
+  --brand-deep:#12233f;
+  --accent:#e9a23b;
+  --accent-deep:#c67f19;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe4ee;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,35,63,.10);
+  --shadow-hover:0 16px 40px rgba(18,35,63,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent-deep);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,35,63,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;font-size:1.12rem;letter-spacing:.5px;}
+.logo:hover{color:#fff;text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--accent),#f3c076);
+  display:grid;place-items:center;color:var(--brand-deep);font-weight:800;flex:none;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;
+  border-radius:10px;padding:.4rem .75rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.12);}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;color:#dce4f4;font-size:.94rem;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(233,162,59,.18);color:#fff;text-decoration:none;}
+.nav a.active{color:var(--accent);}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#12233f;border-bottom:1px solid rgba(255,255,255,.1);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.5rem .9rem .9rem;}
+  .nav a{padding:.65rem .8rem;}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+   radial-gradient(1000px 460px at 82% 10%,rgba(233,162,59,.28),transparent 60%),
+   linear-gradient(160deg,#12233f 0%,#1f3a6b 60%,#274a86 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.11) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;
+  align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.32;margin:0 0 1rem;}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{color:#d5deef;font-size:1.02rem;margin:0 0 1.4rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-size:.96rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#f5b959);color:#1a2a4a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(233,162,59,.4);text-decoration:none;color:#12233f;}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;color:#fff;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;}
+.hero-stats div{min-width:92px;}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--accent);line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:#c3cfe4;}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.42);
+  border:1px solid rgba(255,255,255,.16);transform:rotate(-1deg);
+}
+.hero-visual img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-visual{transform:none;}
+}
+
+/* generic section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-deep);background:rgba(233,162,59,.14);padding:.25rem .7rem;border-radius:999px;font-weight:700;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.4;margin:.7rem 0 .7rem;color:var(--brand-deep);}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--brand);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:linear-gradient(180deg,#eef2fa,#f4f6fb);}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;}
+.cols-3{grid-template-columns:repeat(3,1fr);}
+.cols-4{grid-template-columns:repeat(4,1fr);}
+.cols-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:1024px){.cols-3,.cols-4{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:680px){.cols-3,.cols-4,.cols-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;gap:.55rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9d4ea;}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#1f3a6b,#2f5490);color:#ffd79a;font-size:1.15rem;font-weight:700;
+}
+.pill{display:inline-block;font-size:.76rem;padding:.12rem .55rem;border-radius:999px;background:rgba(31,58,107,.1);color:var(--brand);font-weight:600;}
+
+/* room cards with interaction */
+.room-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.room-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+.room-card img{aspect-ratio:16/10;object-fit:cover;}
+.room-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.room-body h3{margin:0;}
+.room-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.78rem;color:var(--ink-soft);}
+.room-meta span{background:#eef2fa;padding:.16rem .5rem;border-radius:8px;}
+.room-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.36rem .8rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent-deep);background:#fff9ef;}
+.icon-btn.liked{border-color:#e05a5a;color:#c93b3b;background:#fff1f1;}
+.icon-btn.saved{border-color:var(--brand);color:var(--brand);background:#eef3fc;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.88rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .18s ease;
+}
+.filter-bar .chip:hover{border-color:var(--accent);color:var(--accent-deep);}
+.filter-bar .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;
+  min-width:180px;font-family:inherit;
+}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(233,162,59,.22);}
+.empty-tip{display:none;padding:1.2rem;border-radius:var(--radius);background:#fff;border:1px dashed var(--line);color:var(--ink-soft);text-align:center;}
+@media (max-width:680px){.search-box{margin-left:0;width:100%;}.search-box input{min-width:0;flex:1;}}
+
+/* timeline / steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:560px){.steps{grid-template-columns:1fr;}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1rem;background:linear-gradient(135deg,var(--accent),#f5b959);
+  color:#12233f;font-weight:800;font-size:.8rem;padding:.1rem .6rem;border-radius:999px;
+}
+.step h3{margin-top:.5rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px;}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  box-shadow:0 4px 14px rgba(18,35,63,.06);transition:border-color .2s ease;
+}
+details.faq[open]{border-color:var(--accent);}
+details.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent-deep);font-weight:700;flex:none;}
+details.faq[open] summary::after{content:"−";}
+details.faq p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* article / prose */
+.prose{max-width:900px;}
+.prose p{color:var(--ink-soft);}
+.prose h3{margin-top:1.6rem;}
+.prose ul{padding-left:1.2rem;color:var(--ink-soft);}
+.prose li{margin-bottom:.35rem;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#12233f,#274a86);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 50px rgba(18,35,63,.28);
+}
+.cta-band h2{color:#fff;margin-top:0;}
+.cta-band p{color:#cfd9ec;margin:0;}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+/* footer */
+.site-footer{background:#101c33;color:#a9b6cd;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#a9b6cd;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);
+  background:rgba(18,35,63,.95);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.12);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(18,35,63,.32);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent-deep);}
+
+.highlight{color:var(--accent-deep);font-weight:700;}
+.divider{height:1px;background:var(--line);margin:2rem 0;border:0;}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"EntertainmentBusiness",
+  "name":"小马拉大车影院",
+  "description":"小马拉大车影院专注精致小型观影空间，提供私人影院包房、情侣影音包房与聚会观影服务。",
+  "url":"https://www.example.com/xiaoma-laoche-yingyuan",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1200",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","addressLocality":"城市中心商圈"},
+  "openingHours":"Mo-Su 10:00-02:00",
+  "telephone":"400-000-0000",
+  "priceRange":"¥¥"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#home"><span class="logo-mark">马</span>小马拉大车影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#rooms">包房精选</a></li>
+        <li><a href="#service">观影服务</a></li>
+        <li><a href="#guide">选厅指南</a></li>
+        <li><a href="#news">观影资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill" style="background:rgba(233,162,59,.22);color:#ffd79a">私人观影 · 小空间大银幕</span>
+      <h1>小马拉大车影院：<span>小而精的私人观影空间</span></h1>
+      <p class="lead">小马拉大车影院主打精致小包房与高规格影音配置，用恰到好处的空间承载完整的大银幕体验。两三人就能包场，隔音到位、画面通透，看电影也能像在家一样自在。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#rooms">查看包房实录</a>
+        <a class="btn btn-ghost" href="#contact">立即预约场次</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>28</strong><span>主题包房</span></div>
+        <div><strong>4K</strong><span>激光投影</span></div>
+        <div><strong>7.1.4</strong><span>环绕声场</span></div>
+        <div><strong>10:00</strong><span>营业至次日两点</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="小马拉大车影院包房内的双人观影沙发与银幕实景">
+    </div>
+  </div>
+</section>
+
+<section id="rooms">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">精选包房</span>
+      <h2>小马拉大车影院的包房类型一览</h2>
+      <p>不同人数、不同氛围需求，对应不同的包房选择。以下房型均可在前台或线上直接预约，支持临时加座与设备切换。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="包房筛选">
+      <button class="chip active" data-filter="all">全部房型</button>
+      <button class="chip" data-filter="couple">情侣小厅</button>
+      <button class="chip" data-filter="friend">好友聚会</button>
+      <button class="chip" data-filter="family">亲子家庭</button>
+      <div class="search-box">
+        <label class="sr-only" for="roomSearch">搜索包房</label>
+        <input id="roomSearch" type="search" placeholder="搜索“亲子”或“情侣”…">
+      </div>
+    </div>
+
+    <div class="grid cols-3" id="roomGrid">
+      <article class="room-card" data-cat="couple" data-keywords="情侣 小厅 双人 双人沙发 小声">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="小马拉大车影院双人情侣小厅，暖光沙发正对投影幕布">
+        <div class="room-body">
+          <span class="pill">情侣小厅</span>
+          <h3>「小声」双人包房</h3>
+          <p>紧凑而私密的双人空间，适合两人安静看完一部剧情片。可调节氛围灯与软包沙发，让观影节奏完全由自己决定。</p>
+          <div class="room-meta"><span>2 人</span><span>4K 激光</span><span>2 小时起</span></div>
+          <div class="room-actions">
+            <button class="icon-btn js-like" data-count="86">♡ 86</button>
+            <button class="icon-btn js-save">☆ 收藏</button>
+            <button class="icon-btn js-share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card" data-cat="friend" data-keywords="好友 聚会 四人 沙发 环绕声">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="小马拉大车影院四人好友聚会包房，前排沙发与环绕音箱布局">
+        <div class="room-body">
+          <span class="pill">好友聚会</span>
+          <h3>「合页」四人大厅</h3>
+          <p>四座错层沙发加环绕声场，适合朋友间临时组队刷片。房间后方预留了零食台，聚会中途补货不必离场。</p>
+          <div class="room-meta"><span>4 人</span><span>7.1.4 声场</span><span>零食台</span></div>
+          <div class="room-actions">
+            <button class="icon-btn js-like" data-count="64">♡ 64</button>
+            <button class="icon-btn js-save">☆ 收藏</button>
+            <button class="icon-btn js-share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card" data-cat="family" data-keywords="亲子 家庭 儿童 动画 可调节">
+        <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="小马拉大车影院亲子家庭包房，卡通主题软垫座位与低亮度照明">
+        <div class="room-body">
+          <span class="pill">亲子家庭</span>
+          <h3>「木马」亲子厅</h3>
+          <p>低亮度照明、圆角软包座位和可调的片头音量，专为带孩子来看动画的一家设计。房间内配有保温水杯架与儿童脚凳。</p>
+          <div class="room-meta"><span>5 人</span><span>柔和照明</span><span>儿童脚凳</span></div>
+          <div class="room-actions">
+            <button class="icon-btn js-like" data-count="72">♡ 72</button>
+            <button class="icon-btn js-save">☆ 收藏</button>
+            <button class="icon-btn js-share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card" data-cat="couple" data-keywords="情侣 大幕 双人 宽银幕">
+        <img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=700&q=70" alt="小马拉大车影院宽银幕情侣包房，环形灯带与落地投影幕">
+        <div class="room-body">
+          <span class="pill">情侣小厅</span>
+          <h3>「长焦」宽幕包房</h3>
+          <p>仍为双人容量，但换上了更宽的幕布比例，适合看修复版老片与宽画幅新作。墙面吸音棉做了加厚处理。</p>
+          <div class="room-meta"><span>2 人</span><span>加宽幕布</span><span>加厚吸音</span></div>
+          <div class="room-actions">
+            <button class="icon-btn js-like" data-count="58">♡ 58</button>
+            <button class="icon-btn js-save">☆ 收藏</button>
+            <button class="icon-btn js-share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card" data-cat="friend" data-keywords="好友 六人 团体 棋牌 观影">
+        <img src="https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?auto=format&fit=crop&w=700&q=70" alt="小马拉大车影院六人团体包房，阶梯式座椅与后方休闲区">
+        <div class="room-body">
+          <span class="pill">好友聚会</span>
+          <h3>「箱体」六人包房</h3>
+          <p>阶梯式排布保证后排视线不被遮挡，房间内留出独立休闲角，适合看完片再坐下来聊一会儿。</p>
+          <div class="room-meta"><span>6 人</span><span>阶梯座位</span><span>休闲角</span></div>
+          <div class="room-actions">
+            <button class="icon-btn js-like" data-count="47">♡ 47</button>
+            <button class="icon-btn js-save">☆ 收藏</button>
+            <button class="icon-btn js-share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="room-card" data-cat="family" data-keywords="亲子 家庭 三代 通宵 家庭日">
+        <img src="https://images.unsplash.com/photo-1615986201152-7686a4867f30?auto=format&fit=crop&w=700&q=70" alt="小马拉大车影院家庭日包房，宽敞沙发供三代人共同观影">
+        <div class="room-body">
+          <span class="pill">亲子家庭</span>
+          <h3>「马厩」家庭日场</h3>
+          <p>面向三代同堂的周末家庭场，座椅可拼接成大沙发，扶手可抬起。场次时段设在下午，观影结束后正好散步回家。</p>
+          <div class="room-meta"><span>7 人</span><span>可拼沙发</span><span>下午场</span></div>
+          <div class="room-actions">
+            <button class="icon-btn js-like" data-count="39">♡ 39</button>
+            <button class="icon-btn js-save">☆ 收藏</button>
+            <button class="icon-btn js-share">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有匹配到合适的房型，换个关键词试试，比如“亲子”或“聚会”。</p>
+  </div>
+</section>
+
+<section class="alt" id="service">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">观影服务</span>
+      <h2>在小马拉大车影院，一场观影包含什么</h2>
+      <p>我们把注意力放在那些真正影响观影体验的细节上：声音不会被隔壁房间听见，画面亮度不会被误触调乱，坐姿可以一直舒服到片尾字幕滚完。</p>
+    </div>
+    <div class="grid cols-4">
+      <div class="card">
+        <div class="ico">声</div>
+        <h3>独立声学处理</h3>
+        <p>每间包房都做了墙体吸音与门缝密封，隔壁音乐声不会漏进来，也不会传出去。看悬疑片时，细微音效更容易被听见。</p>
+      </div>
+      <div class="card">
+        <div class="ico">画</div>
+        <h3>激光投影与调校</h3>
+        <p>投影亮度与色温按房间环境光单独调校，暗场不发灰，亮场不过曝。片源支持 4K 与常见流媒体格式。</p>
+      </div>
+      <div class="card">
+        <div class="ico">座</div>
+        <h3>可调软包沙发</h3>
+        <p>沙发深度、扶手与脚托可现场调节。长时间观影时可以把靠背放低，两个人的距离也留得恰到好处。</p>
+      </div>
+      <div class="card">
+        <div class="ico">食</div>
+        <h3>零食与热饮服务</h3>
+        <p>简单出品的爆米花、坚果与热饮可送进包房，容器选择静音材质，观影中开盖也不影响同排的人。</p>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <div class="prose">
+      <h3>为什么叫“小马拉大车”</h3>
+      <p>名字来自我们对空间的判断：小型观影空间往往只需要少量座位，却要承载一整套完整的影音系统与隔音工程。用小空间去拉动大配置，靠的是精准的声学设计和克制的装修，而不是一味堆面积。小马拉大车影院把这套思路落实到每间包房，用几十平方米的空间，做出接近专业影厅的观看体验。</p>
+      <h3>适合什么样的观影需求</h3>
+      <p>如果你只想来两三个人看一部电影，又不想在公共影厅里与人共享打扰，小型包房是更省心的选择；如果是一群朋友临时组局，四人与六人包房可以保证每个人都有不被遮挡的视线；如果带孩子出门，亲子厅的低亮度与圆角软包能减少不少顾虑。小马拉大车影院的整体排期会为热门时段预留机动房，临时决定出发也不至于白跑一趟。</p>
+      <ul>
+        <li><strong>看片节奏自定</strong>：随时暂停、回放，看到一半聊两句再继续。</li>
+        <li><strong>片单自由</strong>：自带片源、点播新片或经典修复版均可，由值班员协助调试。</li>
+        <li><strong>不被打扰</strong>：包房独立进出，取物、加饮不必经过公共区域。</li>
+        <li><strong>时长灵活</strong>：两小时起约，按整点叠加，适合不同篇幅的电影。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">选厅指南</span>
+      <h2>第一次来小马拉大车影院，按这四步走</h2>
+      <p>从人数、片型到时段，一步步缩小选择范围。照着走一遍，基本不会选错房间。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>先定人数</h3>
+        <p>两人以内优先情侣小厅，四人左右考虑好友大厅，五人以上再选阶梯式团体房。人数留一两个空位，坐起来更松快。</p>
+      </div>
+      <div class="step">
+        <h3>再挑片型</h3>
+        <p>看宽画幅大片建议选宽幕包房；看悬疑与恐怖题材更适合加厚吸音的房间；动画与合家片优先亲子厅的柔和照明。</p>
+      </div>
+      <div class="step">
+        <h3>锁定时段</h3>
+        <p>周末晚场最满，建议提前一天预约。工作日下午场相对宽松，也更容易约到好用的设备与安静的位置。</p>
+      </div>
+      <div class="step">
+        <h3>到店确认</h3>
+        <p>进房后先试片头声画十分钟，确认亮度、音量与座位距离；如需调整，前台会即时改参数，不必勉强观影。</p>
+      </div>
+    </div>
+
+    <div class="prose" style="margin-top:2rem">
+      <h3>包房面积与容量对照</h3>
+      <p>小马拉大车影院的包房不算多，但每一间都有明确用途。双人包房约十二平方米，足以容纳一张可躺沙发和一条通道；四人包房约二十平方米，采用错层排布避免前后遮挡；六人以上包房超过二十八平方米，配备阶梯座位和独立休闲区。容量上宁可少放一把椅子，也不牺牲视线与通道。</p>
+      <h3>设备切换与片源支持</h3>
+      <p>包房内的投影与音频系统支持 HDMI 接入、无线投屏与本地片源播放三种模式。自带硬盘看电影的客人，可提前把片源拷至前台设备；若使用线上流媒体，值班员会协助确认画质档位与字幕语言。遇上需要反复回放的镜头，遥控器就在手边，随时可以停到想要的那一帧。</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="news">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">观影资讯</span>
+      <h2>小马拉大车影院近期的排期与动向</h2>
+      <p>包房升级、主题片单与开放时段的多项更新，均会在预约入口同步提示。以下为近期动向摘要。</p>
+    </div>
+    <div class="grid cols-2">
+      <article class="card">
+        <span class="pill">12 月上旬</span>
+        <h3>宽幕包房完成声场复调</h3>
+        <p>四间宽幕包房完成低频与环绕声的重新校准，暗场对比度略有提升，看修复版老片时的胶片颗粒更清晰。调试期间短时暂停预约，现已恢复。</p>
+      </article>
+      <article class="card">
+        <span class="pill">12 月中旬</span>
+        <h3>亲子厅新增儿童脚凳与静音饮品杯</h3>
+        <p>亲子厅补充了可调节脚凳，并把饮品杯统一换成带硅胶盖的静音款，减少开盖声对旁边观众的干扰。低亮度照明档位增加至三档。</p>
+      </article>
+      <article class="card">
+        <span class="pill">12 月下旬</span>
+        <h3>跨年夜增设通宵连场包房</h3>
+        <p>年末时段开放通宵连场预约，六人团体房可跨零点继续观影。连场期间提供热饮补给与临时加椅，建议提前三日锁定。</p>
+      </article>
+      <article class="card">
+        <span class="pill">长期</span>
+        <h3>经典修复片单按月更新</h3>
+        <p>每月更新一组修复版片单，涵盖不同年代的剧情与纪录作品，包房内可查看当月在映列表。片单不收取额外费用，随场次一起选择。</p>
+      </article>
+    </div>
+
+    <div class="prose" style="margin-top:2rem">
+      <h3>主题片单怎么选</h3>
+      <p>小马拉大车影院的主题片单按月更换，方向通常围绕“适合小空间里安静看完”的作品。剧情长片、纪录片和修复版经典占比更高，节奏偏慢但值得反复回味的片子会排在双人包房推荐里；家庭与亲子方向则以时长适中、色彩明快的作品为主，避免夜间场次结束后孩子过于困倦。选片时不必纠结，告诉值班员今天想要的气氛，通常能快速匹配到合适的包房与片单。</p>
+      <h3>预约与改期规则</h3>
+      <p>线上预约可选定包房类型与开始时间，到店后按实际人数微调房型。开始前两小时可免费改期一次，临时取消需提前一小时通知；跨到零点之后的连场按整点计费。若遇设备临时维护，前台会主动换至同等级房间，或为客人保留原时段。</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-kicker">常见问答</span>
+      <h2>关于小马拉大车影院的疑问</h2>
+      <p>以下问题来自常客咨询，点击标题即可展开答案。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>包房需要提前多久预约？</summary>
+        <p>工作日通常当天即可约到，周末晚场建议提前一天。冬至、跨年等节点会提前满房，想约六人团体房最好提前三到五天。</p>
+      </details>
+      <details class="faq">
+        <summary>可以自带零食或片源吗？</summary>
+        <p>自带常温零食可以，气味强烈的食物建议留在场外。片源支持 U 盘与移动硬盘，提前交给值班员拷贝即可，播放前会做一次试片。</p>
+      </details>
+      <details class="faq">
+        <summary>包房隔音怎么样，会不会听到隔壁？</summary>
+        <p>包房墙体采用吸音棉与弹性龙骨结构，门缝做了密封处理。正常音量下不会听到隔壁内容，若对低频敏感，可请前台小幅下调重低音。</p>
+      </details>
+      <details class="faq">
+        <summary>带孩子来有什么需要准备？</summary>
+        <p>亲子厅提供圆角软包、儿童脚凳与可调照明，建议选择下午场。儿童需有一位成人陪同，观影中途可随时暂停休息。</p>
+      </details>
+      <details class="faq">
+        <summary>支持临时加座或换房吗？</summary>
+        <p>人数超出预订房型时，在有空房的前提下可现场换至更高一级包房，差价按实际时段计算。加座以单椅形式提供，不额外收取服务费。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <span class="section-kicker" style="background:rgba(233,162,59,.25);color:#ffd79a">预约到店</span>
+        <h2>来小马拉大车影院看一场属于自己的电影</h2>
+        <p>告诉值班员人数、片型与大概时段，我们会为你预留合适的包房。晚场与周末场建议提前锁定，临时出发也可先电话确认空房。</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:.7rem;min-width:190px">
+        <a class="btn btn-primary" href="#rooms">先看包房</a>
+        <button class="btn btn-ghost js-share">分享给同行的人</button>
+      </div>
+    </div>
+
+    <div class="prose" style="margin-top:2.2rem">
+      <h3>到店前的几点提醒</h3>
+      <p>营业时间从上午十点延续到次日凌晨两点，晚场客人建议在开始前十分钟到店，方便完成机房设备确认。包房进出为独立通道，中途取物或加饮可直接与值班员联系，不必穿过公共区域。若计划看完连场，可在前台登记延长时段，通常能优先保留同一间包房。散场时请携带个人物品，投影遥控器与耳机等设备留在座位旁即可。</p>
+      <p>小马拉大车影院始终认为，观影体验取决于细节而不是规模。把包房做小、把声音做干净、把座椅调舒服，让每一场电影都能被完整地看完，这就是我们坚持的运营方式。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小马拉大车影院</h4>
+        <p>专注精致小型观影空间的品牌影院，提供情侣小厅、好友聚会包房与亲子家庭场，配合高规格影音设备与独立声学设计，让观影回归安静与自在。</p>
+      </div>
+      <div>
+        <h4>包房类型</h4>
+        <ul>
+          <li><a href="#rooms">情侣小厅</a></li>
+          <li><a href="#rooms">好友聚会包房</a></li>
+          <li><a href="#rooms">亲子家庭厅</a></li>
+          <li><a href="#rooms">六人团体房</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与资讯</h4>
+        <ul>
+          <li><a href="#service">观影服务说明</a></li>
+          <li><a href="#guide">选厅指南</a></li>
+          <li><a href="#news">近期观影资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店预约</h4>
+        <ul>
+          <li><a href="#contact">预约与改期</a></li>
+          <li><a href="#contact">营业时段说明</a></li>
+          <li><a href="#contact">片单与设备支持</a></li>
+          <li><a href="#home">返回首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小马拉大车影院 · 小型观影空间品牌官网</span>
+      <span>预约时段 10:00—02:00 · 请提前一小时联系</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#roomGrid .room-card');
+  var input = document.getElementById('roomSearch');
+  var tip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var kw = (card.dataset.keywords || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var qOk = !q || kw.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    tip.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      var now = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + now;
+      showToast(liked ? '已为这间包房点赞' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  // 分享
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('分享链接已复制');
+        }).catch(function(){
+          showToast('分享链接：' + url);
+        });
+      }else{
+        showToast('分享链接：' + url);
+      }
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav a[href^="#"]');
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id = en.target.id;
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ obs.observe(s); });
+})();
+</script>
+</body>
+</html>
